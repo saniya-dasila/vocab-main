@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Feedback - Vocabulary App</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='feedback.css') }}">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="fb-header">
+        <div class="fb-header-content">
+            <h1>📚 Feedback Summary</h1>
+            <p>Hello, <span class="username">{{ username }}</span>! Here’s how you’ve been doing.</p>
+        </div>
+        <a href="{{ url_for('index') }}" class="fb-btn-home">🏠 Home</a>
+    </header>
+
+    <main class="fb-main">
+        {% if wrong_words %}
+        <div class="fb-card">
+            <h2>❌ Words You Missed</h2>
+            <p class="fb-subtext">Review them to improve your vocabulary!</p>
+
+            <table class="fb-table">
+                <thead>
+                    <tr>
+                        <th>Word</th>
+                        <th>Times Missed</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for word, count in wrong_words %}
+                    <tr>
+                        <td class="fb-word">{{ word }}</td>
+                        <td class="fb-count">{{ count }}</td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+        {% else %}
+        <div class="fb-empty-card">
+            <h2>🎉 Excellent!</h2>
+            <p>You have no missed words yet — keep it up!</p>
+        </div>
+        {% endif %}
+    </main>
+
+    <footer class="fb-footer">
+        <p>© 2025 Vocabulary App | Built to Learn Smarter Everyday</p>
+    </footer>
+</body>
+</html>

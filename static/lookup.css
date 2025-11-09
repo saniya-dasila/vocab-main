@@ -1,0 +1,133 @@
+/* Page Body */
+.lookup-body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(120deg, #6a50d0, #4e34b6);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+/* Wrapper */
+.lookup-container {
+    width: 100%;
+    max-width: 900px;
+    margin: 2rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Header */
+.lookup-header {
+    text-align: center;
+    color: #fff;
+    margin-bottom: 2rem;
+}
+
+.lookup-header h1 {
+    font-size: 2.4rem;
+    margin-bottom: 0.5rem;
+}
+
+/* Card */
+.lookup-card {
+    width: 100%;
+    background: #fff;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    padding: 2rem;
+    text-align: center;
+}
+
+/* Search Form */
+.lookup-form {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 1.5rem;
+    flex-wrap: wrap;
+}
+
+.lookup-form input {
+    flex: 1;
+    min-width: 200px;
+    padding: 0.8rem;
+    font-size: 1rem;
+    border: 2px solid #4e34b6;
+    border-radius: 8px 0 0 8px;
+    outline: none;
+}
+
+.lookup-form button {
+    padding: 0.8rem 1.5rem;
+    background-color: #4e34b6;
+    color: white;
+    border: none;
+    border-radius: 0 8px 8px 0;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.lookup-form button:hover {
+    background-color: #6a50d0;
+}
+
+/* Loader */
+.loader {
+    font-weight: bold;
+    color: #4e34b6;
+    margin: 1rem 0;
+}
+
+.hidden {
+    display: none;
+}
+
+/* Result Section */
+.lookup-result {
+    margin-top: 1rem;
+}
+
+.lookup-boxes {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.lookup-box {
+    flex: 1 1 250px;
+    background-color: #f5f5f5;
+    padding: 1rem;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+}
+
+.lookup-box h3 {
+    color: #4e34b6;
+    margin-bottom: 0.5rem;
+}
+
+/* Back Button */
+.back-btn {
+    display: inline-block;
+    margin-top: 2rem;
+    padding: 0.5rem 1.5rem;
+    background-color: #4e34b6;
+    color: white;
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+.back-btn:hover {
+    background-color: #6a50d0;
+}
+
+/* Footer */
+.lookup-footer {
+    color: #fff;
+    text-align: center;
+    margin-top: 1.5rem;
+    font-size: 0.9rem;
+}
